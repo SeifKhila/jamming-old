@@ -1,4 +1,4 @@
-# 🎧 Jammming – by Gemma
+# 🎧 Jammming – by Seif
 
 A modern React web app that connects to the Spotify API.  
 Users can search for tracks, build a custom playlist, and save it directly to their Spotify account.
