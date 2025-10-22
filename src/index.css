@@ -1,0 +1,8 @@
+
+/* Gemma theme: deep navy, mint accent, clean cards */
+:root { --bg:#0b1220; --card:#101a2d; --text:#e6ecff; --muted:#9bb1ff; --accent:#35d0ba; }
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
